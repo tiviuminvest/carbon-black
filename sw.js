@@ -1,1 +1,1 @@
-self.addEventListener('install',e=>e.waitUntil(caches.open('carbon-v1').then(c=>c.addAll(['./','./index.html','./manifest.json','./icon.svg']))));self.addEventListener('fetch',e=>{if(e.request.method==='GET')e.respondWith(fetch(e.request).catch(()=>caches.match(e.request)))})
+self.addEventListener('install',e=>e.waitUntil(caches.open('carbon-v2').then(c=>c.addAll(['./','./index.html','./manifest.json','./icon.svg','./apple-touch-icon.png']))));self.addEventListener('fetch',e=>{if(e.request.method==='GET')e.respondWith(fetch(e.request).catch(()=>caches.match(e.request)))})
